@@ -5,7 +5,7 @@ Nexora is a unified workspace dashboard concept for Wyrd Media Labs. It brings P
 ## Project Links
 
 - **GitHub Repository:** https://github.com/muzammil-ja/nexora-platform
-- **Live Demo:** Coming soon — deployment on Vercel.
+- **Live Demo:** https://nexora-platform-mu.vercel.app/
 
 ## Features
 
